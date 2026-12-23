@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keepclassmembers class kotlinx.serialization.json.** { *; }
+-keep class com.cryptorecovery.demo.data.** { *; }
